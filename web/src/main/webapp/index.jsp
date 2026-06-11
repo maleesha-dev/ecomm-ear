@@ -11,6 +11,6 @@
     <title>J2EE EAR APP</title>
 </head>
 <body>
-    <h1>EAR APP | INDEX/h1>
+    <h1>EAR APP | INDEX</h1>
 </body>
 </html>
